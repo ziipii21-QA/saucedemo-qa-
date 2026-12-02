@@ -9,6 +9,7 @@
         <classes>
             <class name="com.saucedemo.tests.LoginTest"/>
             <class name="com.saucedemo.tests.SortTest"/>
+            <class name="com.saucedemo.tests.PurchaseTest"/>
         </classes>
     </test>
 </suite>
